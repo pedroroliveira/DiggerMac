@@ -1,0 +1,24 @@
+# Garimpo — arquivo de mapa (20 colunas x 11 linhas)
+# Legenda:
+#   .  terra
+#   E  esmeralda (dentro da terra)
+#   B  saco de ouro (dentro da terra; a célula abaixo não pode ser túnel)
+#   -  túnel horizontal      |  túnel vertical      +  cruzamento
+#   P  início do jogador     M  entrada de monstros (1 a 4)
+#   C  cerejas (opcional; padrão = primeira entrada M)
+# Túneis vizinhos só se conectam quando os dois aceitam a direção.
+
+name: Coração da Mina
+palette: 3
+map:
+M--+.....M.....+--M.
+.B.|..B..|..B..|.B..
+.E.|.EEE.|.EEE.|.E..
+.E.+-----+-----+.E..
+.E.......|.......E..
+.EE..EE..|..EE..EE..
+.EE..EE.+++.EE..EE..
+..B.....+C+.....B...
+.EEE....+++....EEE..
+.EEE.....|.....EEE..
+.........P..........

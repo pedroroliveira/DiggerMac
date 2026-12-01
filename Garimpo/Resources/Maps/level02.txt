@@ -1,0 +1,24 @@
+# Garimpo — arquivo de mapa (20 colunas x 11 linhas)
+# Legenda:
+#   .  terra
+#   E  esmeralda (dentro da terra)
+#   B  saco de ouro (dentro da terra; a célula abaixo não pode ser túnel)
+#   -  túnel horizontal      |  túnel vertical      +  cruzamento
+#   P  início do jogador     M  entrada de monstros (1 a 4)
+#   C  cerejas (opcional; padrão = primeira entrada M)
+# Túneis vizinhos só se conectam quando os dois aceitam a direção.
+
+name: Galerias Gêmeas
+palette: 1
+map:
+M---+.........+----M
+....|...B.B...|.....
+.EE.|.EEEEEEE.|.EE..
+.EE.|.........|.EE..
+....+----+----+.....
+.B.......|.......B..
+.EEE.....|.....EEE..
+.EEE..B..|..B..EEE..
+......EE.|.EE.......
+......EE.|.EE....EE.
+.EE......P.......EE.
